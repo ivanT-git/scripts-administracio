@@ -6,3 +6,5 @@ echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
 df -h /
 echo "=== ÚS DE LA MEMÒRIA RAM ==="
 free -h
+hecho "=== processos amb més consum de ram ==="
+ps aux --sort=-%mem | head -n 6
