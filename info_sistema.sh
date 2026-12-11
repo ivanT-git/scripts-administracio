@@ -2,10 +2,10 @@
 hostname
 uname -a
 
-mkdir carpeta_ivan
+touch carpeta_ivan
 
 df -h /
 
-free -h
+fre -h
 
 ps aux --sort=-%mem | head -n 6
