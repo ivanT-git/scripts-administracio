@@ -3,7 +3,7 @@ echo "=== INFORMACIÓ DE LA MÀQUINA ==="
 hostname
 uname -a
 echo "=== creacion de carpeta que se llama practica ==="
-mkdir practica
+mkdir carpeta_ivan
 echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
 df -h /
 echo "=== ÚS DE LA MEMÒRIA RAM ==="
