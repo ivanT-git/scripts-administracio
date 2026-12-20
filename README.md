@@ -17,3 +17,6 @@ Scripts de diagnòstic per a servidors Debian.
 
 **Ús:** `./info_sistema.sh`
 
+## Síntesi HTML
+
+- [Veure la web (index.html)](https://ivant-git.github.io/scripts-administracio/SintesiHTML_IvanTeruel/index.html)
